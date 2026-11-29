@@ -28,7 +28,7 @@ inputs:
   prestop-seconds:
     description: Seconds to wait before stopping the container
     required: false
-    default: '5'
+    default: "5"
   docker-run-flags:
     description: Additional flags for `docker run` command
     required: false
@@ -38,6 +38,6 @@ outputs:
     description: Container ID
 
 runs:
-  using: 'node24'
-  main: 'dist/index.js'
-  post: 'dist/index.js'
+  using: "node24"
+  main: "dist/index.js"
+  post: "dist/index.js"
